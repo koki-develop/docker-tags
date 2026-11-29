@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.2](https://github.com/koki-develop/docker-tags/compare/v0.11.1...v0.11.2) (2026-11-29)
+
+
+### Bug Fixes
+
+* Publish Homebrew formula to the tap's Formula directory with a GitHub App token ([#121](https://github.com/koki-develop/docker-tags/issues/121)) ([1e17f14](https://github.com/koki-develop/docker-tags/commit/1e17f14cecfb36452ede42edf7897d577bf50487))
+
 ## [0.11.1](https://github.com/koki-develop/docker-tags/compare/v0.11.0...v0.11.1) (2026-11-29)
 
 
