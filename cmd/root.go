@@ -6,7 +6,7 @@ import (
 	"strings"
 
 	"github.com/distribution/reference"
-	"github.com/docker/cli/cli-plugins/manager"
+	"github.com/docker/cli/cli-plugins/metadata"
 	"github.com/docker/cli/cli-plugins/plugin"
 	"github.com/docker/cli/cli/command"
 	"github.com/spf13/cobra"
@@ -70,7 +70,7 @@ func Execute() {
 			func(c command.Cli) *cobra.Command {
 				return rootCmd
 			},
-			manager.Metadata{
+			metadata.Metadata{
 				SchemaVersion:    "0.1.0",
 				Vendor:           "Koki Sato",
 				Version:          version,

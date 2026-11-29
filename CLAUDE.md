@@ -17,7 +17,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `go run . <image> --output json` - Test with different output formats
 
 ### Tool Management
-- `mise install` - Install tools specified in mise.toml (Go 1.24.3, golangci-lint, goreleaser)
+- `mise install` - Install tools specified in mise.toml (Go, golangci-lint, goreleaser)
 
 ### Code Formatting and Modernization
 - `goimports -w .` - Format Go code and organize imports
